@@ -621,6 +621,13 @@ footer strong {
 ```
 
 ## OUTPUT:
+![alt text](<picture 1.png>)
+![alt text](<picture 2.png>)
+![alt text](<picture 3.png>)
+![alt text](<picture 4.png>)
+![alt text](<picture 5.png>)
+![alt text](<picture 6.png>)
+![alt text](<picture 7.png>)
 
 
 ## RESULT:
